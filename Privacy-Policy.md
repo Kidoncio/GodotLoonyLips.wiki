@@ -20,7 +20,6 @@ We collect several different types of information for various purposes to provid
 
 While using our Service, we may ask you to provide us with certain personally identifiable information that can be used to contact or identify you ("Personal Data"). Personally identifiable information may include, but is not limited to:
 
-*   First name and last name
 *   Cookies and Usage Data
 
 #### Usage Data
